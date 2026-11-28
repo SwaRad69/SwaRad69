@@ -1,5 +1,5 @@
 <p align="center">
-  <b>Sureeee. budddy<a href="https://swaradicoops.mataroa.blog)">.</a></b>
+  <b><a href="https://swaradicoops.mataroa.blog">Sureeee. budddy.</a></b>
 </p>
 
 <p align="center">
